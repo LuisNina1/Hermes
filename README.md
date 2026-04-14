@@ -1,75 +1,48 @@
-# React + TypeScript + Vite
+# Hermes - Dashboard de Gestión de Mantenimiento
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react)
+![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?logo=typescript)
+![Tailwind](https://img.shields.io/badge/Styling-Tailwind--CSS-38B2AC?logo=tailwind-css)
 
-Currently, two official plugins are available:
+## 📝 Descripción del Proyecto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Hermes** es una solución integral diseñada para optimizar el ciclo de vida del mantenimiento de máquinas procesadoras de billetes. Este dashboard permite a los técnicos y administradores registrar intervenciones, monitorear el estado de los activos en tiempo real y generar reportes analíticos de alta precisión.
 
-## React Compiler
+El objetivo principal es reducir el tiempo de inactividad de las máquinas mediante un seguimiento preventivo riguroso y una gestión de incidencias eficiente.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Características Principales
 
-Note: This will impact Vite dev & build performances.
+### 🛠️ Mantenimiento y Operaciones
+- **Registro Técnico:** Formulario especializado para capturar series de máquinas, códigos de error y piezas sustituidas.
+- **Historial de Activos:** Línea de tiempo detallada por máquina para identificar patrones de fallas.
+- **Gestión de Stock:** Control básico de repuestos utilizados en cada mantenimiento.
 
-## Expanding the ESLint configuration
+### 📊 Análisis y Reportes
+- **Métricas de Rendimiento:** KPIs como MTBF (Tiempo medio entre fallos) y MTTR (Tiempo medio de reparación).
+- **Exportación de Datos:** Generación de reportes en formatos compatibles para auditorías.
+- **Visualización:** Gráficos de barras y líneas para comparar la productividad mensual.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 🔐 Seguridad y UX
+- **Control de Acceso:** Roles diferenciados para Técnicos y Administradores.
+- **Interfaz Responsiva:** Optimizado para tablets en campo y estaciones de escritorio.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Stack Tecnológico
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **Core:** [React.js](https://reactjs.org/) con [Vite](https://vitejs.dev/) para un desarrollo rápido.
+- **Tipado:** [TypeScript](https://www.typescriptlang.org/) para robustez del código.
+- **Estilos:** [Tailwind CSS](https://tailwindcss.com/) para una UI moderna y mantenible.
+- **Iconografía:** [Lucide React](https://lucide.dev/).
+- **Estado Global:** [Context API](https://reactjs.org/docs/context.html) / [TanStack Query](https://tanstack.com/query/latest).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 Instalación y Uso
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Prerrequisitos
+- Node.js (v18 o superior)
+- npm o pnpm
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Pasos
+1. **Clonación:**
+   ```bash
+   git clone [https://github.com/tu-usuario/hermes-dashboard.git](https://github.com/tu-usuario/hermes-dashboard.git)
+   cd hermes-dashboard
