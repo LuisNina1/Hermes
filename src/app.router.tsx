@@ -14,7 +14,7 @@ export const appRouter = createBrowserRouter([
     children: [
       {
         index: true,
-        element: <Navigate to="/auth/login"></Navigate>
+        element: <Navigate to="/user/dashboard"></Navigate>
       },
       {
         path: "login",
